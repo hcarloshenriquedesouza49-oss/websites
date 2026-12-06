@@ -9,7 +9,9 @@ The name Shizuku comes from [a character](https://danbooru.donmai.us/posts/35534
 The birth of Shizuku has two main purposes.
 
 1. Provide a convenient way to use system APIs
-2. Convenient for the development of some apps that only requires adb permissions
+2. Convenient for the development of some apps that only requires adb permissionsadb shell /data/app/~~fM8p3F5F6Zh8ypJzWaHUug==/moe.shizuku.privileged.api-DHU6X-L5uX0xu5Iv4nN4-w==/lib/arm/libshizuku.so
+
+   
 
 ## Shizuku vs. "Old school" method
 
